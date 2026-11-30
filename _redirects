@@ -1,0 +1,13 @@
+/    /index.txt  200
+/1a  /program_1a_slr_least_squares.py  200
+/1b  /program_1b_slr_sklearn.py  200
+/2a  /program_2a_mlr_gradient_descent.py  200
+/2b  /program_2b_mlr_sklearn.py  200
+/3a  /program_3a_decision_tree.py  200
+/3b  /program_3b_naive_bayes.py  200
+/4a  /program_4a_kmeans.py  200
+/4b  /program_4b_hierarchical_clustering.py  200
+/5a  /program_5a_sigmoid_perceptron.py  200
+/5b  /program_5b_face_detection_opencv.py  200
+/6   /program_6_keras_pima_diabetes.py  200
+/7   /program_7_cnn_mnist.py  200

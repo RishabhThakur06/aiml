@@ -1,0 +1,26 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.txt" },
+    { "source": "/1a", "destination": "/program_1a_slr_least_squares.py" },
+    { "source": "/1b", "destination": "/program_1b_slr_sklearn.py" },
+    { "source": "/2a", "destination": "/program_2a_mlr_gradient_descent.py" },
+    { "source": "/2b", "destination": "/program_2b_mlr_sklearn.py" },
+    { "source": "/3a", "destination": "/program_3a_decision_tree.py" },
+    { "source": "/3b", "destination": "/program_3b_naive_bayes.py" },
+    { "source": "/4a", "destination": "/program_4a_kmeans.py" },
+    { "source": "/4b", "destination": "/program_4b_hierarchical_clustering.py" },
+    { "source": "/5a", "destination": "/program_5a_sigmoid_perceptron.py" },
+    { "source": "/5b", "destination": "/program_5b_face_detection_opencv.py" },
+    { "source": "/6", "destination": "/program_6_keras_pima_diabetes.py" },
+    { "source": "/7", "destination": "/program_7_cnn_mnist.py" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)\\.py",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
